@@ -1,4 +1,4 @@
-# 🏃‍♂️ Godot 4 - 2D Platformer Controller
+#  Godot 4 - 2D Platformer Controller
 A clean, framerate-independent 2D physics controller written in GDScript.
 
 ### Mechanics Demonstrated:
